@@ -1934,6 +1934,33 @@ body:not(.mob) .his-tx{width:56%;padding-right:12px}
 .mob .jl-q3f{height:260px;flex:none}
 .jl-vbt{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .jl-vbt a.cv-go{text-decoration:none}
+/* ===== celular: ajustes finais (30/11) ===== */
+/* capa: sem logo repetido, foto com corpo inteiro */
+.mob #s-inicio .cvp-lg{display:none}
+.mob #s-inicio .cvp-ft{height:420px}
+.mob #s-inicio .cvp-ft img{position:static;width:100%;height:100%;object-fit:cover;object-position:62% 30%;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent);mask-image:linear-gradient(180deg,#000 72%,transparent)}
+.mob .jl-fl svg{width:34px;height:23px}
+.mob .cvp-cl{flex-wrap:wrap;row-gap:4px}
+/* perfil: campinho menor */
+.mob .jl-pit{height:230px !important}
+.mob #s-perfil .pf3 .ph.mini.jl-mini{height:300px}
+/* físico: total por jogo numa linha */
+.mob .jl-mz .t{font-size:13px;padding:0 4px;white-space:nowrap}
+.mob .jl-mz .c span{letter-spacing:.04em}
+/* tela do vídeo: coluna única, vídeo grande no topo */
+.mob .jl-vd{display:flex !important;flex-direction:column !important;gap:12px}
+.mob .jl-vst{display:flex !important;flex-direction:column !important;align-items:stretch;padding:12px !important;gap:14px;overflow:hidden}
+.mob .jl-vst .jl-vbox{width:100% !important;max-width:none !important;height:auto !important;aspect-ratio:9/16;margin:0}
+.mob .jl-vlab{max-width:none;gap:10px}
+.mob .jl-vlab h3{font-size:24px}
+.mob .jl-vlab .jl-tx{font-size:14.5px}
+.mob .jl-vbt{gap:8px}.mob .jl-vbt .cv-go{flex:1;text-align:center;justify-content:center;padding:12px 10px}
+.mob .jl-play{width:84px;height:84px;margin:-42px 0 0 -42px}.mob .jl-play i{left:33px;top:24px;border-width:18px 0 18px 28px}
+.mob .jl-q3{padding:14px !important}
+.mob .jl-q3f{height:220px;flex:none}
+.mob .cvp-cl i{display:none}
+.mob .cvp-cl span+i+span::before{content:"· ";}
+.mob .cvp-cl{font-size:13px;gap:8px}
 </style></head>
 <body class="dk r4"><div id="pcPalco"></div>
 <template id="L-br"><header class="bar"><img class="lg" data-a="LOGO" alt="4ComM" data-vai="0"><nav class="mn" id="mn"><span class="gr">Jean Louis</span>
